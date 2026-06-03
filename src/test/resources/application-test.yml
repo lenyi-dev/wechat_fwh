@@ -1,0 +1,15 @@
+# 测试环境配置 - 使用 H2 内存数据库，无需 MySQL
+spring:
+  datasource:
+    driver-class-name: org.h2.Driver
+    url: jdbc:h2:mem:wechat_assistant;DB_CLOSE_DELAY=-1;MODE=MySQL
+    username: sa
+    password:
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema-h2.sql
+
+logging:
+  level:
+    com.example.wechatassistant: debug

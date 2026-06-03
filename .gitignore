@@ -1,0 +1,32 @@
+# Maven
+target/
+*.jar
+!*.jar.orig
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Deploy (contains server-specific configs)
+deploy/deploy.py
+deploy/env.sh
+
+# Temp
+*.tmp
+*.bak
+~*
+
+# Claude
+.claude/
